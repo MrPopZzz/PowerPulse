@@ -57,7 +57,7 @@ flowchart TD
     Insight --> AI
 ```
 
-*The diagram illustrates the intended high-level architecture. Adjust individual connections to match the actual event flows and database ownership implemented in the code.*
+*The diagram illustrates the intended high-level architecture.*
 
 ## Microservices
 
